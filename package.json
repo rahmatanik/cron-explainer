@@ -1,0 +1,44 @@
+{
+  "name": "cron-explainer",
+  "version": "1.0.0",
+  "description": "Parse 5-field cron expressions, explain them in plain English and compute the next run times \u2014 zero dependencies.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --experimental-strip-types --no-warnings --test \"test/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.0"
+  },
+  "keywords": [
+    "cron",
+    "crontab",
+    "schedule",
+    "parser",
+    "human-readable"
+  ],
+  "author": "Rahmat Ullah",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rahmatanik/cron-explainer.git"
+  },
+  "bin": {
+    "cron-explainer": "./dist/cli.js"
+  }
+}
